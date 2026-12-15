@@ -13,7 +13,7 @@ I am Stefano Riva, a **Research Scientist** working on **physics-informed machin
 
 At **Autodesk Research** (π-Labs, London), I focus on bridging traditional numerical solvers and modern ML — reduced-order models, state estimation, and scientific machine learning — for advanced simulation and design applications. My background is in reduced-order modelling, data assimilation, and multi-physics simulation, with extensive validation on nuclear, fluid dynamics, and energy systems.
 
-I contribute to open-source tools including [**pyforce**](https://github.com/ERMETE-Lab/ROSE-pyforce), [**PySHRED**](https://github.com/PyShred-Dev/PyShred), and [**ctf4science**](https://github.com/CTF-for-Science/ctf4science), which support model reduction, sparse sensing, and rigorous benchmarking of scientific ML methods.
+I contribute to open-source tools including [**pyforce**](https://github.com/ERMETE-Lab/ROSE-pyforce), [**PySHRED**](https://github.com/PyShred-Dev/PyShred), [**XLB**](https://github.com/Autodesk/XLB), and [**ctf4science**](https://github.com/CTF-for-Science/ctf4science), which support model reduction, sparse sensing, and rigorous benchmarking of scientific ML methods.
 
 ## Highlights
 
@@ -33,28 +33,7 @@ I contribute to open-source tools including [**pyforce**](https://github.com/ERM
 * **Common Task Framework** papers at NeurIPS (Datasets & Benchmarks) and ICLR
 * Journal articles on SHRED state estimation (*Progress in Nuclear Energy*), parametric DMD (*Nuclear Technology*), and MHD reduced-order modelling (*Fusion Engineering and Design*)
 
-### 2024
-* **VISIT Intern**, University of Washington, Seattle — SHRED networks for nuclear state estimation *(Oct – Mar 2025)*
-* **Best Student Paper Award**, NUTHOS-14, Vancouver *(August)*
-* **Young Author Award** (co-author), NENE2024, Portorož *(September)*
-* Qualification to practice the Engineering Profession, Milan *(March)*
-* Journal articles on multi-physics model correction (*Applied Mathematical Modelling*), incompressible Schrödinger flow (*Physics of Fluids*), and OpenMC–FEniCSx coupling (*Nuclear Engineering and Design*)
-
-### 2023
-* **Best Paper Award**, ICAPP-2023, Gyeongju *(April)*
-* Teaching Assistant, *Fission Reactor Physics 1*, Politecnico di Milano
-* Journal articles on hybrid data assimilation (GEIM, PBDW) and GEIM stabilization (*Annals of Nuclear Energy*, *Computer Methods in Applied Mechanics and Engineering*)
-
-### 2022
-* **Best Master Thesis in Engineering**, Cultural Association CISE2007 *(September)*
-* Started PhD in Energy and Nuclear Science and Technology, Politecnico di Milano *(May)*
-* First conference contributions on hybrid data assimilation (NUTHOS) and incompressible Schrödinger flow (NENE)
-
-### 2021
-* **Master's degree** *cum laude*, Nuclear Engineering, Politecnico di Milano
-
-### 2019
-* **Bachelor's degree**, Energy Engineering, Politecnico di Milano
+Full timeline on the [CV](/cv/).
 
 ## Research Interests
 
